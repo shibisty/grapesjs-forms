@@ -1,0 +1,37 @@
+{
+  "name": "@shibisty/grapesjs-forms",
+  "version": "0.2.0",
+  "description": "GrapesJS plugin: a form editor of its own (field types, options, placeholders, attributes, hidden fields with values). A form becomes a component styled by the site's own CSS; submissions go to a REST API (openapi.yaml), IndexedDB or memory. SurveyJS JSON import/export.",
+  "license": "MIT",
+  "exports": {
+    ".": "./src/index.ts",
+    "./runtime": "./src/runtime/index.ts"
+  },
+  "imports": {
+    "grapesjs": "npm:grapesjs@^0.21.13"
+  },
+  "unstable": [
+    "sloppy-imports"
+  ],
+  "nodeModulesDir": "none",
+  "minimumDependencyAge": 0,
+  "compilerOptions": {
+    "lib": [
+      "dom",
+      "dom.iterable",
+      "esnext"
+    ],
+    "noImplicitOverride": false
+  },
+  "publish": {
+    "include": [
+      "src",
+      "README.md",
+      "LICENSE"
+    ],
+    "exclude": [
+      "src/**/*.test.ts",
+      "src/**/*.spec.ts"
+    ]
+  }
+}
